@@ -6,7 +6,7 @@
 // 저장소가 없거나 숨기고 싶으면 github 줄을 지우거나 ""로 두면 아이콘이 나오지 않습니다.
 const SITE_CONTENT = {
   title: "MOVINGWOO HUB",
-  intro: "운영중인 서비스 리스트",
+  intro: "주요 프로젝트 리스트",
   links: [
     {
       image: "https://raw.githubusercontent.com/movingwoo/hub/refs/heads/main/images/wfeature_icon.png",
@@ -14,11 +14,21 @@ const SITE_CONTENT = {
       url: "https://wfeature.movingwoo.com/",
       github: "https://github.com/movingwoo/wfeature"
     },
+    {
+      image: "images/yia_icon.png",
+      desc: "YIA — 텔레그램 AI 비서",
+      github: "https://github.com/movingwoo/yia"
+    },
 	{
       image: "https://raw.githubusercontent.com/movingwoo/hub/refs/heads/main/images/wtools_icon.png",
       desc: "W-Tools — 브라우저 개발자 도구",
       url: "https://wtools.movingwoo.com/",
       github: "https://github.com/movingwoo/wtools"
+    },
+    {
+      image: "images/wlatch_icon.png",
+      desc: "W-Latch — 패스키 인증 게이트",
+      github: "https://github.com/movingwoo/wlatch"
     },
     {
       image: "https://raw.githubusercontent.com/movingwoo/hub/refs/heads/main/images/arc_icon.png",
