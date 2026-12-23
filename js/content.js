@@ -26,6 +26,11 @@ const SITE_CONTENT = {
       github: "https://github.com/movingwoo/wtools"
     },
     {
+      image: "images/wterm_icon.png",
+      desc: "W-Term - 프라이빗 웹 터미널",
+      github: "https://github.com/movingwoo/wterm"
+    },
+    {
       image: "images/wlatch_icon.png",
       desc: "W-Latch — 패스키 인증 게이트",
       github: "https://github.com/movingwoo/wlatch"
@@ -45,11 +50,6 @@ const SITE_CONTENT = {
   // others가 비어 있으면 가로줄과 '기타' 제목까지 통째로 표시되지 않습니다.
   othersTitle: "기타 개발 중이거나 소소한 것들",
   others: [
-    {
-      image: "https://raw.githubusercontent.com/movingwoo/hub/refs/heads/main/images/ready_icon.png", 
-      desc: "프라이빗 웹 터미널",
-      github: "https://github.com/movingwoo/wterm"
-    },
     {
       image: "https://raw.githubusercontent.com/movingwoo/hub/refs/heads/main/images/brainstem_icon.png", 
       desc: "뇌간",
