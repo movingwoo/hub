@@ -15,6 +15,11 @@ const SITE_CONTENT = {
       github: "https://github.com/movingwoo/wfeature"
     },
     {
+      image: "images/padux_icon.png",
+      desc: "Padux — 브라우저 리눅스",
+      github: "https://github.com/movingwoo/padux"
+    },
+    {
       image: "images/yia_icon.png",
       desc: "YIA — 텔레그램 AI 비서",
       github: "https://github.com/movingwoo/yia"
@@ -27,7 +32,7 @@ const SITE_CONTENT = {
     },
     {
       image: "images/wterm_icon.png",
-      desc: "W-Term - 프라이빗 웹 터미널",
+      desc: "W-Term — 프라이빗 웹 터미널",
       github: "https://github.com/movingwoo/wterm"
     },
     {
